@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>SDRSharp.DroneId</AssemblyName>
+    <RootNamespace>SDRSharp.DroneId</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>1.0.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>embedded</DebugType>
+    <!-- Folder that holds SDRSharp.Common.dll, SDRSharp.Radio.dll and SDRSharp.PanView.dll (the "lib" folder of the SDR# plugin SDK). -->
+    <SdrSharpLib Condition="'$(SdrSharpLib)' == ''">lib</SdrSharpLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SDRSharp.Common"><HintPath>$(SdrSharpLib)\SDRSharp.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SDRSharp.Radio"><HintPath>$(SdrSharpLib)\SDRSharp.Radio.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SDRSharp.PanView"><HintPath>$(SdrSharpLib)\SDRSharp.PanView.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

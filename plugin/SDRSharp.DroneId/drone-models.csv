@@ -1,0 +1,3 @@
+# Extra drone models: first characters of the Remote ID serial number, then the name.
+# Remove the # to use a line, then restart SDR#. Example:
+# 1581F6Z9,DJI Mini 4 Pro
